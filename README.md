@@ -1,5 +1,7 @@
 # SyncDB
 
+WARNING: THIS IS A WORK IN PROGRESS NOT READY YET. Please don't use it!
+
 SyncDB is a synchronized engine built to communicate database changes to the client in realtime.
 
 It currently wraps around a SQLAlchemy Model system and propagate changes.
